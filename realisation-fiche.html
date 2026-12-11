@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cas client — Icone Technologies</title>
+<link rel="icon" href="img/icone-logo.svg">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/icone.css">
+<link rel="stylesheet" href="css/solution.css">
+<link rel="stylesheet" href="css/realisations.css">
+</head>
+<body>
+<div id="app"></div>
+<template id="dc"><div class="ic">
+<header class="nav-shell">
+  <nav class="nav" aria-label="Navigation principale">
+    <a class="nav-logo" href="index.html" aria-label="Icone Technologies — accueil"><img src="img/icone-logo.svg" alt="Icone Technologies"></a>
+    <div class="nav-links">
+      <a href="solution-visioconference.html">Solutions</a>
+      <a href="index.html">Secteurs</a>
+      <a class="is-active" href="realisations.html" aria-current="page">Réalisations</a>
+      <a href="contact.html">Showroom</a>
+      <a href="actualites.html">Actualités</a>
+      <a href="entreprise.html">L'entreprise</a>
+    </div>
+    <div class="nav-actions">
+      <a class="nav-phone" href="tel:+33442460444"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>04 42 46 04 44</a>
+      <a class="btn btn-ghost" href="https://shop.icone-technologies.fr">Boutique</a>
+      <a class="btn btn-red" href="contact.html">Demander un devis</a>
+    </div>
+    <button class="burger" type="button" aria-label="{{menuLabel}}" aria-expanded="{{menuExpanded}}" onClick="{{toggleMenu}}">
+      <sc-if value="{{menuOpen}}" hint-placeholder-val="{{ false }}">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </sc-if>
+      <sc-if value="{{menuClosed}}" hint-placeholder-val="{{ true }}">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </sc-if>
+    </button>
+  </nav>
+  <sc-if value="{{menuOpen}}" hint-placeholder-val="{{ false }}">
+    <div class="mobile-menu">
+      <a href="solution-visioconference.html" onClick="{{closeMenu}}">Solutions <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="index.html" onClick="{{closeMenu}}">Secteurs <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="realisations.html" onClick="{{closeMenu}}">Réalisations <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="contact.html">Showroom <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="actualites.html" onClick="{{closeMenu}}">Actualités <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="entreprise.html" onClick="{{closeMenu}}">L'entreprise <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="https://shop.icone-technologies.fr">Boutique en ligne <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-red" href="contact.html">Demander un devis</a>
+      <a class="btn btn-ghost" href="tel:+33442460444">Appeler le 04 42 46 04 44</a>
+    </div>
+  </sc-if>
+</header>
+
+<section class="cs-hero" id="top">
+  <div class="wrap">
+    <nav class="crumb reveal" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a><span class="sep" aria-hidden="true"></span><a href="realisations.html">Réalisations</a><span class="sep" aria-hidden="true"></span><span aria-current="page">[Client]</span></nav>
+    <span class="eyebrow reveal">Cas client</span>
+    <h1 class="reveal" style="animation-delay:.08s">[Titre du projet : ex. une salle du conseil hybride pour 20 élus]</h1>
+    <div class="cs-meta reveal" style="animation-delay:.16s">
+      <div><small>Client</small><b>[Nom du client]</b></div>
+      <div><small>Secteur</small><b>[Secteur]</b></div>
+      <div><small>Lieu</small><b>[Ville]</b></div>
+      <div><small>Année</small><b>[Année]</b></div>
+      <div><small>Solutions</small><span class="chips"><span>Visio</span><span>Connectivité</span></span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cs-cover reveal" style="animation-delay:.24s"><span class="ph">[PHOTO PRINCIPALE DU PROJET — GRAND FORMAT]</span></div>
+
+    <div class="cs-body">
+      <nav class="cs-toc" aria-label="Sommaire du cas client">
+        <a class="is-active" href="#contexte">Le contexte</a><a href="#besoin">Le besoin</a><a href="#solution">Notre solution</a><a href="#resultat">Le résultat</a>
+      </nav>
+      <div>
+        <div class="cs-part" id="contexte">
+          <span class="eyebrow">01 · Le contexte</span>
+          <h2>[Qui est le client et quelle était sa situation ?]</h2>
+          <p class="ph-t">[Présentation du client, de ses espaces et de son organisation avant le projet — 3 à 5 phrases.]</p>
+        </div>
+        <div class="cs-part" id="besoin">
+          <span class="eyebrow">02 · Le besoin</span>
+          <h2>[Quel problème fallait-il résoudre ?]</h2>
+          <p class="ph-t">[Les difficultés rencontrées (réunions hybrides, son, partage d'écran, réseau…) et les objectifs fixés.]</p>
+        </div>
+        <div class="cs-part" id="solution">
+          <span class="eyebrow">03 · Notre solution</span>
+          <h2>[Ce qu'Icone a conçu et installé]</h2>
+          <p class="ph-t">[Démarche : audit, démonstration au showroom, installation, formation des utilisateurs.]</p>
+          <div class="cs-kit"><div><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 8-6 4 6 4V8z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg></span>[Caméra / barre de visio installée]</div><div><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span>[Écran interactif installé]</div><div><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v4"/></svg></span>[Système audio installé]</div><div><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.55a11 11 0 0 1 14 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01"/></svg></span>[Réseau / Wi‑Fi déployé]</div></div>
+        </div>
+        <div class="cs-part" id="resultat">
+          <span class="eyebrow">04 · Le résultat</span>
+          <h2>[Ce qui a changé pour le client]</h2>
+          <p class="ph-t">[Bénéfices concrets constatés après l'installation.]</p>
+          <div class="cs-figs"><div><b>[XX]</b><span>[salles équipées]</span></div><div><b>[XX]</b><span>[utilisateurs formés]</span></div><div><b>[XX]</b><span>[indicateur au choix]</span></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cs-gal" aria-label="Galerie photos">
+      <div>[PHOTO 1]</div><div>[PHOTO 2]</div><div>[PHOTO 3]</div><div>[PHOTO 4]</div>
+    </div>
+
+    <div class="cs-quote">
+      <svg class="q" viewBox="0 0 24 24" aria-hidden="true" fill="#fff"><path d="M3 21c3 0 7-1 7-8V5H3v8h4c0 4-2 6-4 6zM14 21c3 0 7-1 7-8V5h-7v8h4c0 4-2 6-4 6z"/></svg>
+      <blockquote>« [Témoignage du client sur le projet et l'accompagnement d'Icone.] »</blockquote>
+      <cite><i aria-hidden="true"></i><span><b>[Prénom Nom]</b>[Fonction] — [Client]</span></cite>
+    </div>
+
+    <div class="cs-next">
+      <a href="realisations.html"><small>← Toutes les réalisations</small><b>Retour à la liste</b></a>
+      <a href="realisation-fiche.html"><small>Réalisation suivante →</small><b>[Projet suivant]</b></a>
+    </div>
+  </div>
+</section>
+<div style="height:112px"></div>
+<!-- ============ CTA ============ -->
+<section id="contact">
+  <div class="wrap">
+    <div class="band">
+      <svg class="band-disc" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="#fff"/></svg>
+      <div style="position:relative;z-index:1">
+        <span class="eyebrow">Travaillons ensemble</span>
+        <h2 style="margin-top:18px">Un projet ? Parlons-en.</h2>
+        <p>Salle de réunion, classe, accueil ou parc complet : racontez-nous votre besoin, nous revenons vers vous avec une recommandation claire.</p>
+        <div class="band-ctas">
+          <a class="btn btn-white" href="#contact">Demander un devis <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-outline-w" href="tel:+33442460444">04 42 46 04 44</a>
+        </div>
+      </div>
+      <div class="band-card">
+        <div class="row"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><div><b>Adresse</b>92 boulevard de l'Europe<br>13127 Vitrolles (Provence)</div></div>
+        <div class="row"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><div><b>Téléphone</b>04 42 46 04 44</div></div>
+        <div class="row"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><div><b>E-mail</b>contact@icone-technologies.fr</div></div>
+        <div class="row"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><div><b>Horaires</b>[HORAIRES D'OUVERTURE]</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="foot on-dark">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <a class="foot-logo" href="index.html" aria-label="Icone Technologies — accueil"><img src="img/icone-logo.svg" alt="Icone Technologies"></a>
+        <p class="foot-about">Le spécialiste des équipements numériques professionnels en Provence : affichage, collaboration, informatique, téléphonie et reprographie.</p>
+        <div class="social">
+          <a href="#" aria-label="LinkedIn"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 17a24 24 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.6 49.6 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24 24 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.6 49.6 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Entreprise</h4>
+        <ul><li><a href="entreprise.html">Notre histoire</a></li><li><a href="realisations.html">Nos références</a></li><li><a href="contact.html">Votre showroom</a></li><li><a href="index.html">Partenaires</a></li></ul>
+      </div>
+      <div>
+        <h4>Solutions</h4>
+        <ul><li><a href="solution-visioconference.html">Univers numérique</a></li><li><a href="solution-visioconference.html">Reprographie</a></li><li><a href="solution-visioconference.html">Formation</a></li><li><a href="#">Catalogues</a></li><li><a href="https://shop.icone-technologies.fr">Boutique en ligne</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul><li><a href="contact.html">92 bd de l'Europe, 13127 Vitrolles</a></li><li><a href="tel:+33442460444">04 42 46 04 44</a></li><li><a href="mailto:contact@icone-technologies.fr">contact@icone-technologies.fr</a></li></ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Icone Technologies — Tous droits réservés</span>
+      <nav aria-label="Liens légaux"><a href="#">Mentions légales</a><a href="#">CGV</a><a href="#">Confidentialité</a><a href="#">Cookies</a></nav>
+    </div>
+  </div>
+</footer>
+</div>
+</template>
+<script src="js/dc-lite.js"></script>
+<script>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { menuOpen: false };
+  }
+  renderVals() {
+    const open = this.state.menuOpen;
+    return {
+      menuOpen: open, menuClosed: !open,
+      menuLabel: open ? 'Fermer le menu' : 'Ouvrir le menu', menuExpanded: open ? 'true' : 'false',
+      toggleMenu: () => this.setState({ menuOpen: !this.state.menuOpen }),
+      closeMenu: () => this.setState({ menuOpen: false })
+    };
+  }
+}
+DC.mount(Component);
+</script>
+<script src="js/maquette.js"></script>
+</body>
+</html>

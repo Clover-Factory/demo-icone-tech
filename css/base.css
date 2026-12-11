@@ -1,0 +1,15 @@
+/* Base commune à toutes les pages de la maquette */
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{margin:0;background:#F7F5F2}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Sommaire flottant de la maquette (présentation client) */
+.mq{position:fixed;left:16px;bottom:16px;z-index:100;font-family:'Inter',system-ui,sans-serif}
+.mq-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:#141416;color:#fff;font:600 13.5px/1 'Inter',system-ui,sans-serif;cursor:pointer;box-shadow:0 12px 30px -10px rgba(0,0,0,.45)}
+.mq-btn i{width:8px;height:8px;background:#CD4332;transform:rotate(45deg)}
+.mq-panel{position:absolute;left:0;bottom:56px;width:280px;max-height:70vh;overflow:auto;padding:10px;border-radius:20px;background:#141416;color:#fff;box-shadow:0 30px 60px -20px rgba(0,0,0,.55)}
+.mq-panel small{display:block;padding:8px 12px 6px;font:500 11px/1.2 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:#A6A6AF}
+.mq-panel a{display:flex;align-items:center;justify-content:space-between;min-height:42px;padding:0 12px;border-radius:12px;color:#ececf0;text-decoration:none;font-size:14.5px}
+.mq-panel a:hover{background:rgba(255,255,255,.08)}
+.mq-panel a[aria-current]{background:#CD4332;color:#fff}

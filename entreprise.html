@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L'entreprise — Icone Technologies</title>
+<link rel="icon" href="img/icone-logo.svg">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/icone.css">
+<link rel="stylesheet" href="css/solution.css">
+<link rel="stylesheet" href="css/entreprise.css">
+</head>
+<body>
+<div id="app"></div>
+<template id="dc"><div class="ic">
+
+<!-- ============ NAV ============ -->
+<header class="nav-shell">
+  <nav class="nav" aria-label="Navigation principale">
+    <a class="nav-logo" href="index.html" aria-label="Icone Technologies — accueil"><img src="img/icone-logo.svg" alt="Icone Technologies"></a>
+    <div class="nav-links">
+      <a href="solution-visioconference.html">Solutions</a>
+      <a href="index.html">Secteurs</a>
+      <a href="realisations.html">Réalisations</a>
+      <a href="contact.html">Showroom</a>
+      <a href="actualites.html">Actualités</a>
+      <a class="is-active" href="#top" aria-current="page">L'entreprise</a>
+    </div>
+    <div class="nav-actions">
+      <a class="nav-phone" href="tel:+33442460444"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>04 42 46 04 44</a>
+      <a class="btn btn-ghost" href="https://shop.icone-technologies.fr">Boutique</a>
+      <a class="btn btn-red" href="contact.html">Demander un devis</a>
+    </div>
+    <button class="burger" type="button" aria-label="{{menuLabel}}" aria-expanded="{{menuExpanded}}" onClick="{{toggleMenu}}">
+      <sc-if value="{{menuOpen}}" hint-placeholder-val="{{ false }}">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </sc-if>
+      <sc-if value="{{menuClosed}}" hint-placeholder-val="{{ true }}">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </sc-if>
+    </button>
+  </nav>
+  <sc-if value="{{menuOpen}}" hint-placeholder-val="{{ false }}">
+    <div class="mobile-menu">
+      <a href="solution-visioconference.html" onClick="{{closeMenu}}">Solutions <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="index.html" onClick="{{closeMenu}}">Secteurs <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="realisations.html" onClick="{{closeMenu}}">Réalisations <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="contact.html">Showroom <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="actualites.html" onClick="{{closeMenu}}">Actualités <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="entreprise.html" onClick="{{closeMenu}}">L'entreprise <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="https://shop.icone-technologies.fr">Boutique en ligne <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-red" href="contact.html">Demander un devis</a>
+      <a class="btn btn-ghost" href="tel:+33442460444">Appeler le 04 42 46 04 44</a>
+    </div>
+  </sc-if>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="e-hero" id="top">
+  <div class="wrap">
+    <nav class="crumb reveal" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a><span class="sep" aria-hidden="true"></span><span aria-current="page">L'entreprise</span></nav>
+    <div class="e-hero-grid">
+      <div>
+        <span class="eyebrow reveal">L'entreprise</span>
+        <h1 class="reveal" style="animation-delay:.08s">Intégrateur numérique en Provence <em>depuis 1994</em>.</h1>
+        <p class="hero-lead reveal" style="animation-delay:.16s">Née à Vitrolles, Icone a grandi en réunissant plusieurs entreprises et leurs équipes. Aujourd'hui, nous accompagnons entreprises, collectivités, établissements de santé et d'enseignement, de l'audit à la formation.</p>
+        <div class="hero-ctas reveal" style="animation-delay:.24s">
+          <a class="btn btn-red btn-cta" href="#showroom"><span class="sig" aria-hidden="true"></span>Visiter le showroom<span class="arr" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+          <a class="btn btn-ghost" href="#histoire">Notre parcours</a>
+        </div>
+        <div class="e-badges reveal" style="animation-delay:.32s">
+          <span class="e-badge"><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>Vitrolles, Provence</span>
+          <span class="e-badge"><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></svg></span>Formation certifiée Qualiopi</span>
+          <span class="e-badge"><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>Plusieurs métiers réunis</span>
+        </div>
+      </div>
+      <div class="e-visual reveal" style="animation-delay:.2s">
+        <div class="e-count">
+          <svg class="disc" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="#CD4332"/><path d="M-4 112C52 130 116 138 168 140" stroke="#141416" stroke-width="11" fill="none" stroke-linecap="round"/><circle cx="168" cy="140" r="9" fill="#141416"/></svg>
+          <span class="from">D'hier à aujourd'hui</span>
+          <div class="years" aria-label="De 1994 à 2026"><span class="y0">1994</span><span class="ar" aria-hidden="true"></span><span class="y1" aria-hidden="true"></span></div>
+          <div class="age" aria-label="32 ans">​<small>ans</small></div>
+          <p>d'expertise au service des équipements numériques professionnels.</p>
+        </div>
+        <div class="e-photo">[PHOTO DE L'ÉQUIPE OU DES LOCAUX]</div>
+        <div class="e-quali"><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></svg></span><span><b>Certifié Qualiopi</b><small>Organisme de formation depuis 2018</small></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MANIFESTE ============ -->
+<section class="manifest">
+  <div class="wrap">
+    <span class="eyebrow" style="margin-bottom:28px">Ce qui nous anime</span>
+    <p><span class="fill">Rendre la technologie simple. Choisir le bon équipement, l'installer proprement, former ceux qui l'utilisent — pour que vos équipes se concentrent sur l'essentiel : se parler, apprendre, décider.</span></p>
+  </div>
+</section>
+
+<!-- ============ FRISE ============ -->
+<section class="sec" id="histoire" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">Notre parcours</span>
+        <h2>Plus de 30 ans à suivre la technologie.</h2>
+      </div>
+      <p>De l'informatique des années 90 aux salles hybrides d'aujourd'hui, les grandes étapes d'une entreprise qui a grandi avec ses clients.</p>
+    </div>
+    <div class="tl">
+      <span class="tl-line" aria-hidden="true"><i></i></span>
+      <div class="tl-item"><div class="tl-card "><div class="tl-year">1994</div><h3>Naissance d'Icone</h3><p>Icone voit le jour et se développe dans l'informatique, au cœur de la zone industrielle de Vitrolles, au sein de la communauté Vitropole.</p></div><span class="tl-dot" aria-hidden="true"></span></div>
+      <div class="tl-item"><div class="tl-card ph"><div class="tl-year">2002</div><h3>[ÉTAPE À PRÉCISER]</h3><p>[Événement marquant de 2002, à compléter avec le client.]</p></div><span class="tl-dot" aria-hidden="true"></span></div>
+      <div class="tl-item"><div class="tl-card "><div class="tl-year">2018</div><h3>Un organisme de formation certifié Qualiopi</h3><p>Icone crée son propre organisme de formation et obtient la certification Qualiopi.</p></div><span class="tl-dot" aria-hidden="true"></span></div>
+      <div class="tl-item"><div class="tl-card "><div class="tl-year">2018</div><h3>Rachat de mbsms</h3><p>Croissance externe : le rachat de la société mbsms élargit nos compétences dans le numérique.</p></div><span class="tl-dot" aria-hidden="true"></span></div>
+      <div class="tl-item"><div class="tl-card ph"><div class="tl-year">2019</div><h3>[ÉTAPE À PRÉCISER]</h3><p>[Événement marquant de 2019, à compléter avec le client.]</p></div><span class="tl-dot" aria-hidden="true"></span></div>
+      <div class="tl-item"><div class="tl-card now"><div class="tl-year">Aujourd'hui</div><h3>Un intégrateur global</h3><p>Visioconférence, connectivité, affichage, informatique, téléphonie et reprographie : une équipe née du regroupement de plusieurs entreprises, un seul interlocuteur.</p></div><span class="tl-dot" aria-hidden="true"></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VALEURS ============ -->
+<section class="sec dark on-dark" id="valeurs">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">Nos valeurs</span>
+        <h2>Trois engagements, chaque jour.</h2>
+      </div>
+      <p>Ce sont elles qui guident nos conseils, nos installations et la relation que nous construisons avec vous.</p>
+    </div>
+    <div class="vals">
+      <div class="val"><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg></span><span class="num" aria-hidden="true">01</span><h3>Innovation</h3><p>Chercher sans cesse des solutions nouvelles et créatives, pour vous proposer ce qui se fait de mieux.</p></div>
+      <div class="val"><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><span class="num" aria-hidden="true">02</span><h3>Collaboration</h3><p>Le travail d'équipe, une communication ouverte et le respect mutuel, en interne comme avec vous.</p></div>
+      <div class="val"><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><span class="num" aria-hidden="true">03</span><h3>Honnêteté & intégrité</h3><p>Une activité menée de manière éthique et transparente : le bon conseil, pas la vente à tout prix.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ÉQUIPE ============ -->
+<section class="sec" id="equipe">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">L'équipe</span>
+        <h2>Tous les métiers sous un même toit.</h2>
+      </div>
+      <p>Du premier rendez-vous à la maintenance, chaque étape de votre projet est portée par un spécialiste.</p>
+    </div>
+    <div class="team">
+      <div class="pole"><div class="pole-img"><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>[PHOTO DE L'ÉQUIPE]</div><h3>Conseil & commercial</h3><p>Votre interlocuteur, de l'analyse du besoin jusqu'au devis.</p></div>
+      <div class="pole"><div class="pole-img"><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>[PHOTO DE L'ÉQUIPE]</div><h3>Installation</h3><p>Des techniciens qui intègrent, raccordent et paramètrent vos équipements.</p></div>
+      <div class="pole"><div class="pole-img"><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><path d="m4.93 4.93 4.24 4.24M14.83 14.83l4.24 4.24M14.83 9.17l4.24-4.24M4.93 19.07l4.24-4.24"/></svg></span>[PHOTO DE L'ÉQUIPE]</div><h3>Maintenance & SAV</h3><p>Interventions, pièces détachées et maintenance préventive.</p></div>
+      <div class="pole"><div class="pole-img"><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span>[PHOTO DE L'ÉQUIPE]</div><h3>Formation</h3><p>Notre organisme certifié Qualiopi accompagne vos utilisateurs.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RÉFÉRENCES ============ -->
+<section class="sec" id="references" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">Ils nous font confiance</span>
+        <h2>Santé, collectivités, entreprises.</h2>
+      </div>
+      <p>Hôpitaux, métropole, département, communes de la région et entreprises : quelques-unes des structures que nous avons équipées.</p>
+    </div>
+  </div>
+  <div class="refs">
+    <div class="refs-row"><div class="refs-track"><div class="ref"><span>Santé</span><b>CHU de Nice</b></div><div class="ref"><span>Collectivité</span><b>Métropole Aix-Marseille-Provence</b></div><div class="ref"><span>Collectivité</span><b>Ville d'Istres</b></div><div class="ref"><span>Santé</span><b>Hôpitaux de Marseille</b></div><div class="ref"><span>Collectivité</span><b>Ville de Draguignan</b></div><div class="ref"><span>Entreprise</span><b>Châteauform'</b></div><div class="ref"><span>Santé</span><b>CHU de Nice</b></div><div class="ref"><span>Collectivité</span><b>Métropole Aix-Marseille-Provence</b></div><div class="ref"><span>Collectivité</span><b>Ville d'Istres</b></div><div class="ref"><span>Santé</span><b>Hôpitaux de Marseille</b></div><div class="ref"><span>Collectivité</span><b>Ville de Draguignan</b></div><div class="ref"><span>Entreprise</span><b>Châteauform'</b></div></div></div>
+    <div class="refs-row rev"><div class="refs-track"><div class="ref"><span>Collectivité</span><b>Département des Bouches-du-Rhône</b></div><div class="ref"><span>Collectivité</span><b>Ville de Lambesc</b></div><div class="ref"><span>Collectivité</span><b>Ville de Trets</b></div><div class="ref"><span>Collectivité</span><b>Ville de Rousset</b></div><div class="ref"><span>Collectivité</span><b>Ville de Vauvert</b></div><div class="ref"><span>Collectivité</span><b>Ville de Tarascon</b></div><div class="ref"><span>Entreprise</span><b>Fêter &amp; Recevoir</b></div><div class="ref"><span>Collectivité</span><b>Département des Bouches-du-Rhône</b></div><div class="ref"><span>Collectivité</span><b>Ville de Lambesc</b></div><div class="ref"><span>Collectivité</span><b>Ville de Trets</b></div><div class="ref"><span>Collectivité</span><b>Ville de Rousset</b></div><div class="ref"><span>Collectivité</span><b>Ville de Vauvert</b></div><div class="ref"><span>Collectivité</span><b>Ville de Tarascon</b></div><div class="ref"><span>Entreprise</span><b>Fêter &amp; Recevoir</b></div></div></div>
+  </div>
+  <div class="wrap">
+    <div class="refs-foot"><p>Et bien d'autres encore…</p><a class="btn btn-ghost" href="realisations.html">Voir nos réalisations <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</section>
+
+<!-- ============ SHOWROOM ============ -->
+<section class="sec" id="showroom" style="padding-top:0">
+  <div class="wrap">
+    <div class="sr">
+      <div class="sr-map" role="img" aria-label="Plan du showroom et des espaces de démonstration">
+        <svg class="floor" viewBox="0 0 800 520" preserveAspectRatio="none" aria-hidden="true">
+          <rect x="40" y="40" width="720" height="440" rx="14" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="2"/>
+          <path d="M300 40v170M300 290v190M540 40v120M540 230v250M40 300h260M540 300h220" stroke="rgba(255,255,255,.12)" stroke-width="2"/>
+          <rect x="80" y="90" width="160" height="14" rx="4" fill="rgba(255,255,255,.14)"/><rect x="380" y="70" width="120" height="12" rx="4" fill="rgba(255,255,255,.14)"/>
+          <rect x="90" y="360" width="150" height="70" rx="10" fill="rgba(255,255,255,.06)"/><rect x="580" y="320" width="130" height="60" rx="10" fill="rgba(255,255,255,.06)"/>
+          <rect x="330" y="420" width="160" height="34" rx="6" fill="rgba(255,255,255,.08)"/><rect x="600" y="140" width="110" height="70" rx="30" fill="rgba(255,255,255,.06)"/>
+        </svg>
+        <div class="hot" style="left:22%;top:26%"><i></i><span>Tableaux &amp; VPI interactifs</span></div><div class="hot" style="left:58%;top:18%"><i></i><span>Écrans &amp; paperboards interactifs</span></div><div class="hot" style="left:24%;top:64%"><i></i><span>Tablettes pour l'éducation</span></div><div class="hot" style="left:66%;top:56%"><i></i><span>Solutions d'encaissement</span></div><div class="hot" style="left:42%;top:84%"><i></i><span>Copieurs dernière génération</span></div><div class="hot" style="left:80%;top:34%"><i></i><span>Salle de visio [à confirmer]</span></div>
+        <span class="ph">[PHOTO OU PLAN DU SHOWROOM]</span>
+      </div>
+      <div class="sr-body">
+        <span class="eyebrow">Votre showroom</span>
+        <h2>Voir, toucher, comparer.</h2>
+        <p>Notre showroom de Vitrolles est à votre disposition pour découvrir et tester un panel de solutions numériques et bureautiques, rencontrer un membre de l'équipe et obtenir des conseils d'experts.</p>
+        <ul class="sr-list">
+          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Tableaux et vidéoprojecteurs interactifs</li>
+          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Écrans et paperboards interactifs</li>
+          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Tablettes dédiées à l'éducation</li>
+          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Solutions d'encaissement</li>
+          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Photocopieurs de dernière génération</li>
+        </ul>
+        <div class="sr-addr"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><div><b>92 boulevard de l'Europe, 13127 Vitrolles</b><br>[HORAIRES D'OUVERTURE]</div></div>
+        <div class="sr-ctas"><a class="btn btn-red" href="#contact">Prendre rendez-vous <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-ghost" href="tel:+33442460444">04 42 46 04 44</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section id="contact">
+  <div class="wrap">
+    <div class="band">
+      <svg class="band-disc" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="#fff"/></svg>
+      <div style="position:relative;z-index:1">
+        <span class="eyebrow">Travaillons ensemble</span>
+        <h2 style="margin-top:18px">Un projet ? Parlons-en.</h2>
+        <p>Salle de réunion, classe, accueil ou parc complet : racontez-nous votre besoin, nous revenons vers vous avec une recommandation claire.</p>
+        <div class="band-ctas">
+          <a class="btn btn-white" href="#contact">Demander un devis <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-outline-w" href="tel:+33442460444">04 42 46 04 44</a>
+        </div>
+      </div>
+      <div class="band-card">
+        <div class="row"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><div><b>Adresse</b>92 boulevard de l'Europe<br>13127 Vitrolles (Provence)</div></div>
+        <div class="row"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><div><b>Téléphone</b>04 42 46 04 44</div></div>
+        <div class="row"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><div><b>E-mail</b>contact@icone-technologies.fr</div></div>
+        <div class="row"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><div><b>Horaires</b>[HORAIRES D'OUVERTURE]</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot on-dark">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <a class="foot-logo" href="index.html" aria-label="Icone Technologies — accueil"><img src="img/icone-logo.svg" alt="Icone Technologies"></a>
+        <p class="foot-about">Le spécialiste des équipements numériques professionnels en Provence : affichage, collaboration, informatique, téléphonie et reprographie.</p>
+        <div class="social">
+          <a href="#" aria-label="LinkedIn"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 17a24 24 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.6 49.6 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24 24 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.6 49.6 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Entreprise</h4>
+        <ul><li><a href="#top">Notre histoire</a></li><li><a href="realisations.html">Nos références</a></li><li><a href="#showroom">Votre showroom</a></li><li><a href="index.html">Partenaires</a></li></ul>
+      </div>
+      <div>
+        <h4>Solutions</h4>
+        <ul><li><a href="solution-visioconference.html">Univers numérique</a></li><li><a href="solution-visioconference.html">Reprographie</a></li><li><a href="solution-visioconference.html">Formation</a></li><li><a href="#">Catalogues</a></li><li><a href="https://shop.icone-technologies.fr">Boutique en ligne</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul><li><a href="#showroom">92 bd de l'Europe, 13127 Vitrolles</a></li><li><a href="tel:+33442460444">04 42 46 04 44</a></li><li><a href="mailto:contact@icone-technologies.fr">contact@icone-technologies.fr</a></li></ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Icone Technologies — Tous droits réservés</span>
+      <nav aria-label="Liens légaux"><a href="#">Mentions légales</a><a href="#">CGV</a><a href="#">Confidentialité</a><a href="#">Cookies</a></nav>
+    </div>
+  </div>
+</footer>
+
+</div>
+</template>
+<script src="js/dc-lite.js"></script>
+<script>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { menuOpen: false };
+  }
+  renderVals() {
+    const open = this.state.menuOpen;
+    return {
+      menuOpen: open,
+      menuClosed: !open,
+      menuLabel: open ? 'Fermer le menu' : 'Ouvrir le menu',
+      menuExpanded: open ? 'true' : 'false',
+      toggleMenu: () => this.setState({ menuOpen: !this.state.menuOpen }),
+      closeMenu: () => this.setState({ menuOpen: false })
+    };
+  }
+}
+DC.mount(Component);
+</script>
+<script src="js/maquette.js"></script>
+</body>
+</html>

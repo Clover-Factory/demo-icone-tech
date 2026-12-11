@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Showroom &amp; contact — Icone Technologies</title>
+<link rel="icon" href="img/icone-logo.svg">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/icone.css">
+<link rel="stylesheet" href="css/solution.css">
+<link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+<div id="app"></div>
+<template id="dc"><div class="ic">
+
+<!-- ============ NAV ============ -->
+<header class="nav-shell">
+  <nav class="nav" aria-label="Navigation principale">
+    <a class="nav-logo" href="index.html" aria-label="Icone Technologies — accueil"><img src="img/icone-logo.svg" alt="Icone Technologies"></a>
+    <div class="nav-links">
+      <a href="solution-visioconference.html">Solutions</a>
+      <a href="index.html">Secteurs</a>
+      <a href="realisations.html">Réalisations</a>
+      <a class="is-active" href="#top" aria-current="page">Showroom &amp; contact</a>
+      <a href="actualites.html">Actualités</a>
+      <a href="entreprise.html">L'entreprise</a>
+    </div>
+    <div class="nav-actions">
+      <a class="nav-phone" href="tel:+33442460444"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>04 42 46 04 44</a>
+      <a class="btn btn-ghost" href="https://shop.icone-technologies.fr">Boutique</a>
+      <a class="btn btn-red" href="#formulaire">Demander un devis</a>
+    </div>
+    <button class="burger" type="button" aria-label="{{menuLabel}}" aria-expanded="{{menuExpanded}}" onClick="{{toggleMenu}}">
+      <sc-if value="{{menuOpen}}" hint-placeholder-val="{{ false }}">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </sc-if>
+      <sc-if value="{{menuClosed}}" hint-placeholder-val="{{ true }}">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </sc-if>
+    </button>
+  </nav>
+  <sc-if value="{{menuOpen}}" hint-placeholder-val="{{ false }}">
+    <div class="mobile-menu">
+      <a href="solution-visioconference.html" onClick="{{closeMenu}}">Solutions <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="index.html" onClick="{{closeMenu}}">Secteurs <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="realisations.html" onClick="{{closeMenu}}">Réalisations <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="#top" onClick="{{closeMenu}}">Showroom <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="actualites.html" onClick="{{closeMenu}}">Actualités <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="entreprise.html" onClick="{{closeMenu}}">L'entreprise <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="https://shop.icone-technologies.fr">Boutique en ligne <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-red" href="#formulaire" onClick="{{closeMenu}}">Demander un devis</a>
+      <a class="btn btn-ghost" href="tel:+33442460444">Appeler le 04 42 46 04 44</a>
+    </div>
+  </sc-if>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="c-hero" id="top">
+  <div class="wrap">
+    <nav class="crumb reveal" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a><span class="sep" aria-hidden="true"></span><span aria-current="page">Showroom &amp; contact</span></nav>
+    <span class="eyebrow reveal">Showroom &amp; contact</span>
+    <h1 class="reveal" style="animation-delay:.08s">Parlons de <em>votre projet</em>.</h1>
+    <p class="hero-lead reveal" style="animation-delay:.16s">Un devis, une question ou l'envie de tester avant de choisir : écrivez-nous, appelez-nous ou venez nous voir à Vitrolles.</p>
+    <div class="c-quick reveal" style="animation-delay:.24s">
+      <a class="qk" href="tel:+33442460444"><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span><small>Appelez-nous</small><b>04 42 46 04 44</b><span class="sub">[HORAIRES DE L'ACCUEIL TÉLÉPHONIQUE]</span></span></a>
+      <a class="qk" href="mailto:contact@icone-technologies.fr"><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span><span><small>Écrivez-nous</small><b>contact@icone-technologies.fr</b><span class="sub">Réponse [DÉLAI À PRÉCISER]</span></span></a>
+      <a class="qk" href="#acces"><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span><span><small>Venez nous voir</small><b>Showroom de Vitrolles</b><span class="sub">92 boulevard de l'Europe</span></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FORMULAIRES ============ -->
+<section style="padding:40px 0 112px">
+  <div class="wrap">
+    <div class="mode" role="group" aria-label="Type de demande">
+      <button type="button" class="{{mDevis}}" aria-pressed="{{pDevis}}" onClick="{{setDevis}}"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Demande de devis</button>
+      <button type="button" class="{{mVisite}}" aria-pressed="{{pVisite}}" onClick="{{setVisite}}"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Visite du showroom</button>
+    </div>
+    <div class="ct-grid">
+      <div>
+        <div class="panel-w wz {{devisHidden}}" id="formulaire">
+          <div class="wsteps" aria-hidden="true">
+            <div class="wstep {{w1}}"><div class="bar"><i></i></div><span><em>1</em>Votre besoin</span></div>
+            <div class="wstep {{w2}}"><div class="bar"><i></i></div><span><em>2</em>Votre structure</span></div>
+            <div class="wstep {{w3}}"><div class="bar"><i></i></div><span><em>3</em>Vos coordonnées</span></div>
+          </div>
+
+          <div class="{{s1h}}">
+            <h2>Quel est votre projet ?</h2>
+            <p class="hint">Sélectionnez un ou plusieurs besoins.</p>
+            <div class="wz-body"><div class="opts" role="group" aria-label="Vos besoins">
+            <button type="button" class="opt {{o.visio}}" aria-pressed="{{ap.visio}}" onClick="{{tg.visio}}"><span class="oi"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 8-6 4 6 4V8z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg></span>Visioconférence<span class="tick"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span></button>
+            <button type="button" class="opt {{o.conn}}" aria-pressed="{{ap.conn}}" onClick="{{tg.conn}}"><span class="oi"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.55a11 11 0 0 1 14 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01"/></svg></span>Connectivité &amp; réseau<span class="tick"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span></button>
+            <button type="button" class="opt {{o.ecran}}" aria-pressed="{{ap.ecran}}" onClick="{{tg.ecran}}"><span class="oi"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span>Écrans interactifs<span class="tick"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span></button>
+            <button type="button" class="opt {{o.affich}}" aria-pressed="{{ap.affich}}" onClick="{{tg.affich}}"><span class="oi"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="15" rx="2"/><path d="m17 2-5 5-5-5"/></svg></span>Affichage dynamique<span class="tick"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span></button>
+            <button type="button" class="opt {{o.info}}" aria-pressed="{{ap.info}}" onClick="{{tg.info}}"><span class="oi"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01M6 18h.01"/></svg></span>Informatique<span class="tick"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span></button>
+            <button type="button" class="opt {{o.tel}}" aria-pressed="{{ap.tel}}" onClick="{{tg.tel}}"><span class="oi"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>Téléphonie IP<span class="tick"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span></button>
+            <button type="button" class="opt {{o.repro}}" aria-pressed="{{ap.repro}}" onClick="{{tg.repro}}"><span class="oi"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg></span>Reprographie<span class="tick"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span></button>
+            <button type="button" class="opt {{o.mob}}" aria-pressed="{{ap.mob}}" onClick="{{tg.mob}}"><span class="oi"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 9V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v3"/><path d="M3 16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5H7V11a2 2 0 0 0-4 0z"/><path d="M5 18v2M19 18v2"/></svg></span>Mobilier<span class="tick"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span></button>
+            <button type="button" class="opt {{o.form}}" aria-pressed="{{ap.form}}" onClick="{{tg.form}}"><span class="oi"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span>Formation<span class="tick"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span></button>
+            </div></div>
+          </div>
+
+          <div class="{{s2h}}">
+            <h2>Parlez-nous de votre structure.</h2>
+            <p class="hint">Pour vous orienter vers le bon interlocuteur.</p>
+            <div class="wz-body">
+              <span class="lbl" id="l-sec">Votre secteur</span>
+              <div class="pills" role="group" aria-labelledby="l-sec"><sc-for list="{{sectors}}" as="x" hint-placeholder-count="8"><button type="button" class="pill-b {{x.cls}}" aria-pressed="{{x.pressed}}" onClick="{{x.pick}}">{{x.label}}</button></sc-for></div>
+              <span class="lbl" id="l-size">Nombre de salles ou d'espaces à équiper</span>
+              <div class="pills" role="group" aria-labelledby="l-size"><sc-for list="{{sizes}}" as="x" hint-placeholder-count="4"><button type="button" class="pill-b {{x.cls}}" aria-pressed="{{x.pressed}}" onClick="{{x.pick}}">{{x.label}}</button></sc-for></div>
+              <span class="lbl" id="l-del">Votre échéance</span>
+              <div class="pills" role="group" aria-labelledby="l-del"><sc-for list="{{delays}}" as="x" hint-placeholder-count="4"><button type="button" class="pill-b {{x.cls}}" aria-pressed="{{x.pressed}}" onClick="{{x.pick}}">{{x.label}}</button></sc-for></div>
+              <div class="fields" style="margin-top:28px"><div class="field"><label for="ville">Ville <small>(facultatif)</small></label><input id="ville" name="ville" type="text" autocomplete="address-level2"></div></div>
+            </div>
+          </div>
+
+          <div class="{{s3h}}">
+            <h2>Comment vous recontacter ?</h2>
+            <p class="hint">Un conseiller revient vers vous [DÉLAI DE RÉPONSE À PRÉCISER].</p>
+            <div class="wz-body">
+              <div class="fields">
+                <div class="field"><label for="prenom">Prénom</label><input id="prenom" name="prenom" type="text" autocomplete="given-name"></div><div class="field"><label for="nom">Nom</label><input id="nom" name="nom" type="text" autocomplete="family-name"></div>
+                <div class="field"><label for="societe">Société ou établissement</label><input id="societe" name="societe" type="text" autocomplete="organization"></div><div class="field"><label for="fonction">Fonction <small>(facultatif)</small></label><input id="fonction" name="fonction" type="text" autocomplete="organization-title"></div>
+                <div class="field"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email"></div><div class="field"><label for="tel">Téléphone</label><input id="tel" name="tel" type="tel" autocomplete="tel"></div>
+                <div class="field full"><label for="msg">Votre message <small>(facultatif)</small></label><textarea id="msg" name="msg" placeholder="Décrivez vos espaces, vos usages, vos contraintes…"></textarea></div>
+              </div>
+              <label class="consent"><input type="checkbox">J'accepte que mes données soient utilisées pour traiter ma demande, conformément à la politique de confidentialité.</label>
+            </div>
+          </div>
+
+          <div class="{{doneH}}">
+            <div class="done-box" role="status">
+              <svg class="ok" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><path d="M30 52l13 13 27-29"/></svg>
+              <h2>Merci, votre demande est envoyée !</h2>
+              <p>Un conseiller Icone étudie votre projet et revient vers vous [DÉLAI DE RÉPONSE]. Envie d'aller plus vite ? Appelez le 04 42 46 04 44.</p>
+              <button type="button" class="btn btn-ghost" onClick="{{reset}}">Faire une nouvelle demande</button>
+            </div>
+          </div>
+
+          <div class="wz-nav {{navH}}">
+            <span class="count">Étape {{step}} sur 3</span>
+            <div class="grp">
+              <sc-if value="{{hasPrev}}" hint-placeholder-val="{{ false }}"><button type="button" class="btn btn-ghost" onClick="{{prev}}"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>Retour</button></sc-if>
+              <sc-if value="{{notLast}}" hint-placeholder-val="{{ true }}"><button type="button" class="btn btn-red" onClick="{{next}}" disabled="{{nextDisabled}}">Continuer <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></sc-if>
+              <sc-if value="{{isLast}}" hint-placeholder-val="{{ false }}"><button type="button" class="btn btn-red btn-cta" onClick="{{submit}}"><span class="sig" aria-hidden="true"></span>Envoyer ma demande<span class="arr" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></sc-if>
+            </div>
+          </div>
+        </div>
+        <div class="panel-w wz {{visiteHidden}}">
+          <div class="{{vFormH}}">
+            <h2>Réservez votre visite du showroom.</h2>
+            <p class="hint">Découvrez et testez les équipements avec un membre de l'équipe, à Vitrolles.</p>
+            <div class="wz-body">
+              <span class="lbl" id="l-day">Choisissez un jour</span>
+              <div class="cal" role="group" aria-labelledby="l-day">
+                <sc-for list="{{days}}" as="d" hint-placeholder-count="10"><button type="button" class="day {{d.cls}}" aria-pressed="{{d.pressed}}" aria-label="{{d.full}}" onClick="{{d.pick}}"><small>{{d.wd}}</small><b>{{d.n}}</b><small>{{d.m}}</small></button></sc-for>
+              </div>
+              <span class="lbl" id="l-slot">Choisissez un créneau</span>
+              <div class="slots" role="group" aria-labelledby="l-slot">
+                <sc-for list="{{slots}}" as="s" hint-placeholder-count="4"><button type="button" class="slot {{s.cls}}" aria-pressed="{{s.pressed}}" disabled="{{s.disabled}}" onClick="{{s.pick}}">{{s.label}}</button></sc-for>
+              </div>
+              <p class="cal-note">Créneaux indicatifs — [à connecter à l'agenda d'Icone]. Les créneaux barrés sont complets.</p>
+              <span class="lbl" id="l-int">Ce que vous souhaitez découvrir</span>
+              <div class="pills" role="group" aria-labelledby="l-int"><sc-for list="{{interests}}" as="x" hint-placeholder-count="5"><button type="button" class="pill-b {{x.cls}}" aria-pressed="{{x.pressed}}" onClick="{{x.pick}}">{{x.label}}</button></sc-for></div>
+              <div class="fields" style="margin-top:28px">
+                <div class="field"><label for="v-nom">Nom et prénom</label><input id="v-nom" name="v-nom" type="text" autocomplete="name"></div><div class="field"><label for="v-soc">Société ou établissement</label><input id="v-soc" name="v-soc" type="text" autocomplete="organization"></div>
+                <div class="field"><label for="v-email">E-mail</label><input id="v-email" name="v-email" type="email" autocomplete="email"></div><div class="field"><label for="v-tel">Téléphone</label><input id="v-tel" name="v-tel" type="tel" autocomplete="tel"></div>
+              </div>
+            </div>
+            <div class="wz-nav">
+              <span class="count">{{vSummary}}</span>
+              <div class="grp"><button type="button" class="btn btn-red btn-cta" onClick="{{vsubmit}}" disabled="{{vDisabled}}"><span class="sig" aria-hidden="true"></span>Demander ce créneau<span class="arr" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button></div>
+            </div>
+          </div>
+          <div class="{{vDoneH}}">
+            <div class="done-box" role="status">
+              <svg class="ok" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><path d="M30 52l13 13 27-29"/></svg>
+              <h2>À très vite au showroom !</h2>
+              <p>Votre demande de visite pour le {{vDate}} à {{vSlot}} est bien envoyée. Un conseiller vous confirme le rendez-vous [DÉLAI].</p>
+              <button type="button" class="btn btn-ghost" onClick="{{vreset}}">Choisir un autre créneau</button>
+            </div>
+          </div>
+        </div>
+      </div>
+        <aside class="recap" aria-label="Récapitulatif">
+          <div class="{{devisHidden}}" style="display:flex;flex-direction:column;gap:18px">
+            <span class="eyebrow">Votre demande</span>
+            <div class="rc-row"><small>Besoins</small>
+              <sc-if value="{{hasNeeds}}" hint-placeholder-val="{{ false }}"><div class="rc-tags"><sc-for list="{{needLabels}}" as="n" hint-placeholder-count="2"><span>{{n}}</span></sc-for></div></sc-if>
+              <sc-if value="{{noNeeds}}" hint-placeholder-val="{{ true }}"><span class="v empty">À sélectionner</span></sc-if>
+            </div>
+            <div class="rc-row"><small>Secteur</small><span class="v {{rc.secCls}}">{{rc.sec}}</span></div>
+            <div class="rc-row"><small>Espaces</small><span class="v {{rc.sizeCls}}">{{rc.size}}</span></div>
+            <div class="rc-row"><small>Échéance</small><span class="v {{rc.delCls}}">{{rc.del}}</span></div>
+          </div>
+          <div class="{{visiteHidden}}" style="display:flex;flex-direction:column;gap:18px">
+            <span class="eyebrow">Votre visite</span>
+            <div class="rc-row"><small>Date</small><span class="v {{rv.dateCls}}">{{rv.date}}</span></div>
+            <div class="rc-row"><small>Créneau</small><span class="v {{rv.slotCls}}">{{rv.slot}}</span></div>
+            <div class="rc-row"><small>Lieu</small><span class="v">92 bd de l'Europe, 13127 Vitrolles</span></div>
+          </div>
+          <ul class="rc-assure">
+            <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Un interlocuteur unique, de l'étude à la maintenance</li>
+            <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Démonstration possible dans notre showroom</li>
+            <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Achat ou location de 24 à 63 mois</li>
+          </ul>
+          <a class="rc-call" href="tel:+33442460444"><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span>Vous préférez en parler ?<b>04 42 46 04 44</b></span></a>
+        </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACCÈS ============ -->
+<section id="acces" style="padding:0 0 0">
+  <div class="wrap">
+    <div class="acc-sec">
+      <div class="map" role="img" aria-label="Plan d'accès stylisé vers le showroom Icone à Vitrolles">
+        <svg viewBox="0 0 800 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <path class="road main" d="M-20 340C160 300 300 320 420 250S640 120 820 110"/>
+          <path class="road main" d="M250 -20C270 120 300 240 330 460"/>
+          <path class="road sec" d="M-20 140C120 160 260 170 470 196S700 240 820 300"/>
+          <path class="road sec" d="M560 -20C540 100 500 160 470 196S420 330 440 460"/>
+          <path class="road sec" d="M100 460C140 380 200 330 300 300"/>
+          <path class="road" stroke-width="3" d="M620 460C600 380 560 300 470 196M700 -20C680 60 640 130 600 160"/>
+          <path class="route" d="M-20 340C160 300 300 320 420 250C445 235 460 215 470 196"/>
+        </svg>
+        <div class="pin" style="left:58.75%;top:44.5%"><span class="pin-tag"><img src="img/icone-logo.svg" alt="">Showroom Icone</span><span class="pin-dot"></span></div>
+        <span class="ph">Plan stylisé — [INTÉGRER UNE CARTE INTERACTIVE]</span>
+      </div>
+      <div class="acc-info">
+        <span class="eyebrow">Accès</span>
+        <h2>Venir au showroom.</h2>
+        <div class="ai-row"><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span><div><b>Adresse</b>92 boulevard de l'Europe<br>13127 Vitrolles (Bouches-du-Rhône)</div></div>
+        <div class="ai-row"><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><div><b>Horaires</b>[HORAIRES D'OUVERTURE]</div></div>
+        <div class="ai-row"><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17h14M6 17v2M18 17v2M3 13l2-6h14l2 6v4H3z"/><circle cx="7.5" cy="14" r="1"/><circle cx="16.5" cy="14" r="1"/></svg></span><div><b>Stationnement</b>[INFORMATIONS PARKING]</div></div>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:auto">
+          <a class="btn btn-ink" href="https://www.google.com/maps/search/?api=1&amp;query=92+boulevard+de+l%27Europe+13127+Vitrolles"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 11 19-9-9 19-2-8z"/></svg>Itinéraire</a>
+          <a class="btn btn-ghost" href="tel:+33442460444">04 42 46 04 44</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot on-dark">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <a class="foot-logo" href="index.html" aria-label="Icone Technologies — accueil"><img src="img/icone-logo.svg" alt="Icone Technologies"></a>
+        <p class="foot-about">Le spécialiste des équipements numériques professionnels en Provence : affichage, collaboration, informatique, téléphonie et reprographie.</p>
+        <div class="social">
+          <a href="#" aria-label="LinkedIn"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 17a24 24 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.6 49.6 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24 24 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.6 49.6 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Entreprise</h4>
+        <ul><li><a href="entreprise.html">Notre histoire</a></li><li><a href="realisations.html">Nos références</a></li><li><a href="#acces">Votre showroom</a></li><li><a href="index.html">Partenaires</a></li></ul>
+      </div>
+      <div>
+        <h4>Solutions</h4>
+        <ul><li><a href="solution-visioconference.html">Univers numérique</a></li><li><a href="solution-visioconference.html">Reprographie</a></li><li><a href="solution-visioconference.html">Formation</a></li><li><a href="#">Catalogues</a></li><li><a href="https://shop.icone-technologies.fr">Boutique en ligne</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul><li><a href="#acces">92 bd de l'Europe, 13127 Vitrolles</a></li><li><a href="tel:+33442460444">04 42 46 04 44</a></li><li><a href="mailto:contact@icone-technologies.fr">contact@icone-technologies.fr</a></li></ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Icone Technologies — Tous droits réservés</span>
+      <nav aria-label="Liens légaux"><a href="#">Mentions légales</a><a href="#">CGV</a><a href="#">Confidentialité</a><a href="#">Cookies</a></nav>
+    </div>
+  </div>
+</footer>
+
+</div>
+</template>
+<script src="js/dc-lite.js"></script>
+<script>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { menuOpen: false, mode: 'devis', step: 1, sent: false, needs: ['visio', 'conn'], sector: null, size: null, delay: null, day: null, slot: null, interests: [], vsent: false };
+  }
+  pills(list, key, multi) {
+    const cur = this.state[key];
+    return list.map((label) => {
+      const on = multi ? cur.indexOf(label) !== -1 : cur === label;
+      return {
+        label, cls: on ? 'is-on' : '', pressed: on ? 'true' : 'false',
+        pick: () => {
+          if (multi) this.setState({ [key]: on ? cur.filter((x) => x !== label) : cur.concat([label]) });
+          else this.setState({ [key]: on ? null : label });
+        }
+      };
+    });
+  }
+  renderVals() {
+    const st = this.state;
+    const NEEDS = {"visio": "Visioconférence", "conn": "Connectivité & réseau", "ecran": "Écrans interactifs", "affich": "Affichage dynamique", "info": "Informatique", "tel": "Téléphonie IP", "repro": "Reprographie", "mob": "Mobilier", "form": "Formation"};
+    const o = {}, ap = {}, tg = {};
+    Object.keys(NEEDS).forEach((k) => {
+      const on = st.needs.indexOf(k) !== -1;
+      o[k] = on ? 'is-on' : ''; ap[k] = on ? 'true' : 'false';
+      tg[k] = () => this.setState({ needs: on ? st.needs.filter((x) => x !== k) : st.needs.concat([k]) });
+    });
+    const hid = (b) => (b ? '' : 'is-hidden');
+    const step = st.step;
+    const wcls = (n) => (st.sent || n < step ? 'done' : n === step ? 'cur' : '');
+    // Calendrier : 10 prochains jours ouvrés
+    const days = [];
+    const d = new Date();
+    while (days.length < 10) {
+      d.setDate(d.getDate() + 1);
+      const wd = d.getDay();
+      if (wd === 0 || wd === 6) continue;
+      const idx = days.length;
+      const full = d.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
+      days.push({
+        wd: d.toLocaleDateString('fr-FR', { weekday: 'short' }).replace('.', ''),
+        n: String(d.getDate()),
+        m: d.toLocaleDateString('fr-FR', { month: 'short' }).replace('.', ''),
+        full,
+        cls: st.day === idx ? 'is-on' : '', pressed: st.day === idx ? 'true' : 'false',
+        pick: () => this.setState({ day: idx, slot: null })
+      });
+    }
+    const SLOTS = ['9 h 00', '10 h 30', '14 h 00', '15 h 30'];
+    const slots = SLOTS.map((label, j) => {
+      const full = st.day !== null && (st.day * 3 + j) % 5 === 0;
+      return {
+        label, disabled: st.day === null || full,
+        cls: st.slot === label ? 'is-on' : '', pressed: st.slot === label ? 'true' : 'false',
+        pick: () => this.setState({ slot: label })
+      };
+    });
+    const dayLabel = st.day !== null ? days[st.day].full : null;
+    const rcv = (v, empty) => ({ v: v || empty, cls: v ? '' : 'empty' });
+    const sec = rcv(st.sector, 'À préciser'), size = rcv(st.size, 'À préciser'), del = rcv(st.delay, 'À préciser');
+    const vd = rcv(dayLabel, 'À choisir'), vs = rcv(st.slot, 'À choisir');
+    const open = st.menuOpen;
+    return {
+      mDevis: st.mode === 'devis' ? 'is-on' : '', mVisite: st.mode === 'visite' ? 'is-on' : '',
+      pDevis: st.mode === 'devis' ? 'true' : 'false', pVisite: st.mode === 'visite' ? 'true' : 'false',
+      setDevis: () => this.setState({ mode: 'devis' }), setVisite: () => this.setState({ mode: 'visite' }),
+      devisHidden: hid(st.mode === 'devis'), visiteHidden: hid(st.mode === 'visite'),
+      w1: wcls(1), w2: wcls(2), w3: wcls(3),
+      s1h: hid(!st.sent && step === 1), s2h: hid(!st.sent && step === 2), s3h: hid(!st.sent && step === 3),
+      doneH: hid(st.sent), navH: hid(!st.sent),
+      o, ap, tg,
+      sectors: this.pills(['Entreprise', 'Collectivité', 'Éducation', 'Santé & social', 'Commerce', 'Hôtellerie', 'Industrie', 'Autre'], 'sector', false),
+      sizes: this.pills(['1', '2 à 5', '6 à 10', 'Plus de 10'], 'size', false),
+      delays: this.pills(['Dès que possible', 'Sous 3 mois', 'Sous 6 mois', 'Je me renseigne'], 'delay', false),
+      interests: this.pills(['Tableaux & VPI interactifs', 'Écrans & paperboards interactifs', 'Tablettes éducation', "Solutions d'encaissement", 'Copieurs'], 'interests', true),
+      step,
+      hasPrev: step > 1, notLast: step < 3, isLast: step === 3,
+      nextDisabled: step === 1 && st.needs.length === 0,
+      next: () => this.setState({ step: Math.min(3, step + 1) }),
+      prev: () => this.setState({ step: Math.max(1, step - 1) }),
+      submit: () => this.setState({ sent: true }),
+      reset: () => this.setState({ sent: false, step: 1, needs: [], sector: null, size: null, delay: null }),
+      hasNeeds: st.needs.length > 0, noNeeds: st.needs.length === 0,
+      needLabels: st.needs.map((k) => NEEDS[k]),
+      rc: { sec: sec.v, secCls: sec.cls, size: size.v, sizeCls: size.cls, del: del.v, delCls: del.cls },
+      days, slots,
+      vFormH: hid(!st.vsent), vDoneH: hid(st.vsent),
+      vDisabled: st.day === null || !st.slot,
+      vSummary: st.day !== null && st.slot ? dayLabel + ' · ' + st.slot : 'Choisissez un jour et un créneau',
+      vsubmit: () => this.setState({ vsent: true }),
+      vreset: () => this.setState({ vsent: false, slot: null }),
+      vDate: dayLabel || '', vSlot: st.slot || '',
+      rv: { date: vd.v, dateCls: vd.cls, slot: vs.v, slotCls: vs.cls },
+      menuOpen: open, menuClosed: !open,
+      menuLabel: open ? 'Fermer le menu' : 'Ouvrir le menu', menuExpanded: open ? 'true' : 'false',
+      toggleMenu: () => this.setState({ menuOpen: !this.state.menuOpen }),
+      closeMenu: () => this.setState({ menuOpen: false })
+    };
+  }
+}
+DC.mount(Component);
+</script>
+<script src="js/maquette.js"></script>
+</body>
+</html>

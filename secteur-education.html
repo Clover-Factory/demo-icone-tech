@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Éducation — Icone Technologies</title>
+<link rel="icon" href="img/icone-logo.svg">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/icone.css">
+<link rel="stylesheet" href="css/solution.css">
+<link rel="stylesheet" href="css/pages2.css">
+</head>
+<body>
+<div id="app"></div>
+<template id="dc"><div class="ic">
+<header class="nav-shell">
+  <nav class="nav" aria-label="Navigation principale">
+    <a class="nav-logo" href="index.html" aria-label="Icone Technologies — accueil"><img src="img/icone-logo.svg" alt="Icone Technologies"></a>
+    <div class="nav-links">
+      <a href="solution-visioconference.html">Solutions</a>
+      <a class="is-active" href="#top" aria-current="page">Secteurs</a>
+      <a href="realisations.html">Réalisations</a>
+      <a href="contact.html">Showroom</a>
+      <a href="actualites.html">Actualités</a>
+      <a href="entreprise.html">L'entreprise</a>
+    </div>
+    <div class="nav-actions">
+      <a class="nav-phone" href="tel:+33442460444"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>04 42 46 04 44</a>
+      <a class="btn btn-ghost" href="https://shop.icone-technologies.fr">Boutique</a>
+      <a class="btn btn-red" href="contact.html">Demander un devis</a>
+    </div>
+    <button class="burger" type="button" aria-label="{{menuLabel}}" aria-expanded="{{menuExpanded}}" onClick="{{toggleMenu}}">
+      <sc-if value="{{menuOpen}}" hint-placeholder-val="{{ false }}">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </sc-if>
+      <sc-if value="{{menuClosed}}" hint-placeholder-val="{{ true }}">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </sc-if>
+    </button>
+  </nav>
+  <sc-if value="{{menuOpen}}" hint-placeholder-val="{{ false }}">
+    <div class="mobile-menu">
+      <a href="solution-visioconference.html" onClick="{{closeMenu}}">Solutions <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="index.html" onClick="{{closeMenu}}">Secteurs <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="realisations.html" onClick="{{closeMenu}}">Réalisations <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="contact.html">Showroom <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="actualites.html" onClick="{{closeMenu}}">Actualités <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="entreprise.html" onClick="{{closeMenu}}">L'entreprise <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="https://shop.icone-technologies.fr">Boutique en ligne <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-red" href="contact.html">Demander un devis</a>
+      <a class="btn btn-ghost" href="tel:+33442460444">Appeler le 04 42 46 04 44</a>
+    </div>
+  </sc-if>
+</header>
+
+<section class="sx-hero" id="top">
+  <div class="wrap">
+    <nav class="crumb reveal" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a><span class="sep" aria-hidden="true"></span><a href="index.html">Secteurs</a><span class="sep" aria-hidden="true"></span><span aria-current="page">Éducation</span></nav>
+    <div class="sx-grid">
+      <div>
+        <span class="eyebrow reveal">Secteur · Éducation</span>
+        <h1 class="reveal" style="animation-delay:.08s">La classe numérique, <em>clés en main</em>.</h1>
+        <p class="hero-lead reveal" style="animation-delay:.16s">Connexion, ordinateurs ou tablettes, tableau interactif et impression : nous équipons les établissements pour enrichir l'enseignement — et formons les équipes pédagogiques.</p>
+        <div class="hero-ctas reveal" style="animation-delay:.24s">
+          <a class="btn btn-red btn-cta" href="contact.html"><span class="sig" aria-hidden="true"></span>Équiper mon établissement<span class="arr" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+          <a class="btn btn-ghost" href="contact.html">Visiter le showroom</a>
+        </div>
+        <div class="sx-tags reveal" style="animation-delay:.32s"><span>Écoles</span><span>Collèges</span><span>Lycées</span><span>Enseignement supérieur</span><span>Centres de formation</span></div>
+      </div>
+      <div class="classe reveal" style="animation-delay:.2s" aria-hidden="true">
+        <div class="board"><div class="board-in">
+          <svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid meet">
+            <path class="draw" d="M70 160C100 90 130 70 160 110S210 170 240 110 300 50 340 80"/>
+            <path class="draw d2" d="M70 50h90M70 70h60"/>
+            <path class="draw d3" d="M250 170h80M250 190h50"/>
+          </svg>
+          <span class="tools"><i></i><i></i><i></i></span>
+        </div></div>
+        <span class="beam"></span>
+        <div class="tabs-row">
+          <div class="tab-dev"><b></b><b></b><span class="sync"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span></div>
+          <div class="tab-dev"><b></b><b></b><span class="sync"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span></div>
+          <div class="tab-dev"><b></b><b></b><span class="sync"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span></div>
+          <div class="tab-dev"><b></b><b></b><span class="sync"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span></div>
+        </div>
+        <div class="s-chip c1"><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M3 21v-5h5"/></svg></span><span>Partage vers les tablettes<small>Toute la classe suit</small></span></div>
+        <div class="s-chip c2"><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></svg></span><span>Formation Qualiopi<small>Pour les enseignants</small></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:72px">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">Les usages</span><h2>Ce que change une classe numérique.</h2></div><p>Des outils au service de la pédagogie, pensés pour être simples à utiliser au quotidien par les enseignants comme par les élèves.</p></div>
+    <div class="uses"><div class="use"><span class="n">01</span><h3>Enseigner</h3><p>Présenter, annoter et enrichir le cours sur un écran interactif, avec vos ressources numériques.</p></div><div class="use"><span class="n">02</span><h3>Collaborer</h3><p>Faire travailler les élèves ensemble, au tableau comme depuis leurs tablettes.</p></div><div class="use"><span class="n">03</span><h3>Connecter</h3><p>Une connexion fiable en classe pour les ordinateurs, les tablettes et les cours à distance.</p></div><div class="use"><span class="n">04</span><h3>Imprimer</h3><p>Des copieurs adaptés au rythme d'un établissement, avec maintenance et consommables suivis.</p></div></div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">L'équipement type</span><h2>Une classe, cinq briques qui fonctionnent ensemble.</h2></div><p>Nous dimensionnons chaque élément selon la taille de la salle, le niveau et le projet pédagogique de l'établissement.</p></div>
+    <div class="expl">
+      <svg class="links" viewBox="0 0 1000 560" preserveAspectRatio="none" aria-hidden="true"><path d="M300 140 420 220"/><path d="M700 140 580 220"/><path d="M300 430 420 340"/><path d="M700 430 580 340"/><path d="M500 360 500 470"/></svg>
+      <div class="expl-center" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+      <div class="callout k1"><b><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>Tableau ou écran interactif</b><span>Le cœur de la classe : écrire, annoter, partager.</span></div><div class="callout k2"><b><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8h20v8H2z"/><circle cx="7" cy="12" r="2"/><path d="M14 12h4M6 16l-2 4M18 16l2 4"/></svg>Vidéoprojecteur interactif</b><span>Une alternative pour les grandes surfaces de projection.</span></div><div class="callout k3"><b><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M12 18h.01"/></svg>Ordinateurs & tablettes</b><span>Des postes élèves et enseignants prêts à l'emploi.</span></div><div class="callout k4"><b><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.55a11 11 0 0 1 14 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01"/></svg>Connexion réseau</b><span>Un Wi‑Fi et un réseau adaptés à toute une classe connectée.</span></div><div class="callout k5"><b><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>Impression</b><span>Copieurs et imprimantes pour l'établissement.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="quali">
+      <div class="quali-badge">
+        <svg class="ring" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="90" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="6 10"/><circle cx="100" cy="100" r="60" fill="none" stroke="#fff" stroke-width="2"/></svg>
+        <span class="eyebrow" style="color:rgba(255,255,255,.85)">Depuis 2018</span>
+        <div class="big">Qualiopi</div>
+        <p>Notre organisme de formation est certifié : vos formations peuvent être éligibles aux dispositifs de financement. [À CONFIRMER]</p>
+      </div>
+      <div class="quali-body">
+        <span class="eyebrow">Former les équipes</span>
+        <h2>Des enseignants à l'aise dès la rentrée.</h2>
+        <p>Le meilleur équipement ne sert à rien s'il reste éteint. Nous formons les équipes pédagogiques à la prise en main des outils, en établissement.</p>
+        <ul><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Prise en main du tableau interactif</li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Partage vers les tablettes</li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Logiciels pédagogiques (ex. EzWrite)</li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>[MODULES À PRÉCISER]</li></ul>
+      </div>
+    </div>
+    <div class="pub"><p><b>Marchés publics :</b> [référencements, centrales d'achat et accompagnement des appels d'offres à préciser avec le client].</p><a class="btn btn-ghost" href="contact.html">Nous consulter <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">Solutions associées</span><h2>Pour aller plus loin.</h2></div><p>Les solutions les plus demandées par les établissements d'enseignement.</p></div>
+    <div class="links-grid"><a class="lk" href="#"><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span><b>Écrans interactifs</b><span>Découvrir <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="lk" href="solution-visioconference.html"><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 8-6 4 6 4V8z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg></span><b>Visioconférence & cours hybrides</b><span>Découvrir <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="lk" href="solution-visioconference.html"><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.55a11 11 0 0 1 14 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01"/></svg></span><b>Connectivité & réseau</b><span>Découvrir <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="lk" href="#"><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg></span><b>Reprographie</b><span>Découvrir <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="lk" href="#"><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span><b>Formation</b><span>Découvrir <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+  </div>
+</section>
+
+<section style="padding:0 0 112px">
+  <div class="wrap">
+    <div class="faq-wrap">
+      <div class="sec-head"><span class="eyebrow">Questions fréquentes</span><h2 style="margin-top:18px">Établissements : vos questions.</h2><p>Une autre question ? Appelez-nous au 04 42 46 04 44.</p></div>
+      <div class="faq"><details name="faq" open><summary>Accompagnez-vous les écoles, collèges et lycées ?<span class="pm" aria-hidden="true"></span></summary><div class="ans">Oui : nous équipons les établissements d'enseignement, de la salle de classe à l'amphithéâtre, et formons les équipes pédagogiques.</div></details><details name="faq"><summary>Pouvez-vous former les enseignants ?<span class="pm" aria-hidden="true"></span></summary><div class="ans">Notre organisme de formation, certifié Qualiopi, accompagne la prise en main des équipements par les enseignants.</div></details><details name="faq"><summary>Peut-on voir les équipements avant de choisir ?<span class="pm" aria-hidden="true"></span></summary><div class="ans">Oui : tableaux et vidéoprojecteurs interactifs, écrans, paperboards interactifs et tablettes pour l'éducation sont présentés dans notre showroom de Vitrolles.</div></details><details name="faq"><summary>Travaillez-vous avec les marchés publics ?<span class="pm" aria-hidden="true"></span></summary><div class="ans">[À PRÉCISER AVEC LE CLIENT : référencements, centrales d'achat, réponses aux appels d'offres.]</div></details></div>
+    </div>
+  </div>
+</section>
+<!-- ============ CTA ============ -->
+<section id="contact">
+  <div class="wrap">
+    <div class="band">
+      <svg class="band-disc" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="#fff"/></svg>
+      <div style="position:relative;z-index:1">
+        <span class="eyebrow">Travaillons ensemble</span>
+        <h2 style="margin-top:18px">Un projet ? Parlons-en.</h2>
+        <p>Salle de réunion, classe, accueil ou parc complet : racontez-nous votre besoin, nous revenons vers vous avec une recommandation claire.</p>
+        <div class="band-ctas">
+          <a class="btn btn-white" href="#contact">Demander un devis <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-outline-w" href="tel:+33442460444">04 42 46 04 44</a>
+        </div>
+      </div>
+      <div class="band-card">
+        <div class="row"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><div><b>Adresse</b>92 boulevard de l'Europe<br>13127 Vitrolles (Provence)</div></div>
+        <div class="row"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><div><b>Téléphone</b>04 42 46 04 44</div></div>
+        <div class="row"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><div><b>E-mail</b>contact@icone-technologies.fr</div></div>
+        <div class="row"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><div><b>Horaires</b>[HORAIRES D'OUVERTURE]</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="foot on-dark">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <a class="foot-logo" href="index.html" aria-label="Icone Technologies — accueil"><img src="img/icone-logo.svg" alt="Icone Technologies"></a>
+        <p class="foot-about">Le spécialiste des équipements numériques professionnels en Provence : affichage, collaboration, informatique, téléphonie et reprographie.</p>
+        <div class="social">
+          <a href="#" aria-label="LinkedIn"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 17a24 24 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.6 49.6 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24 24 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.6 49.6 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Entreprise</h4>
+        <ul><li><a href="entreprise.html">Notre histoire</a></li><li><a href="realisations.html">Nos références</a></li><li><a href="contact.html">Votre showroom</a></li><li><a href="index.html">Partenaires</a></li></ul>
+      </div>
+      <div>
+        <h4>Solutions</h4>
+        <ul><li><a href="solution-visioconference.html">Univers numérique</a></li><li><a href="solution-visioconference.html">Reprographie</a></li><li><a href="solution-visioconference.html">Formation</a></li><li><a href="#">Catalogues</a></li><li><a href="https://shop.icone-technologies.fr">Boutique en ligne</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul><li><a href="contact.html">92 bd de l'Europe, 13127 Vitrolles</a></li><li><a href="tel:+33442460444">04 42 46 04 44</a></li><li><a href="mailto:contact@icone-technologies.fr">contact@icone-technologies.fr</a></li></ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Icone Technologies — Tous droits réservés</span>
+      <nav aria-label="Liens légaux"><a href="#">Mentions légales</a><a href="#">CGV</a><a href="#">Confidentialité</a><a href="#">Cookies</a></nav>
+    </div>
+  </div>
+</footer>
+</div>
+</template>
+<script src="js/dc-lite.js"></script>
+<script>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { menuOpen: false };
+  }
+  renderVals() {
+    const open = this.state.menuOpen;
+    return {
+      menuOpen: open, menuClosed: !open,
+      menuLabel: open ? 'Fermer le menu' : 'Ouvrir le menu', menuExpanded: open ? 'true' : 'false',
+      toggleMenu: () => this.setState({ menuOpen: !this.state.menuOpen }),
+      closeMenu: () => this.setState({ menuOpen: false })
+    };
+  }
+}
+DC.mount(Component);
+</script>
+<script src="js/maquette.js"></script>
+</body>
+</html>

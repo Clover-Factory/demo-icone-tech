@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visioconférence &amp; connectivité — Icone Technologies</title>
+<link rel="icon" href="img/icone-logo.svg">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/icone.css">
+<link rel="stylesheet" href="css/solution.css">
+</head>
+<body>
+<div id="app"></div>
+<template id="dc"><div class="ic">
+
+<!-- ============ NAV ============ -->
+<header class="nav-shell">
+  <nav class="nav" aria-label="Navigation principale">
+    <a class="nav-logo" href="index.html" aria-label="Icone Technologies — accueil"><img src="img/icone-logo.svg" alt="Icone Technologies"></a>
+    <div class="nav-links">
+      <a class="is-active" href="#top" aria-current="page">Solutions</a>
+      <a href="index.html">Secteurs</a>
+      <a href="realisations.html">Réalisations</a>
+      <a href="contact.html">Showroom</a>
+      <a href="actualites.html">Actualités</a>
+      <a href="entreprise.html">L'entreprise</a>
+    </div>
+    <div class="nav-actions">
+      <a class="nav-phone" href="tel:+33442460444"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>04 42 46 04 44</a>
+      <a class="btn btn-ghost" href="https://shop.icone-technologies.fr">Boutique</a>
+      <a class="btn btn-red" href="contact.html">Demander un devis</a>
+    </div>
+    <button class="burger" type="button" aria-label="{{menuLabel}}" aria-expanded="{{menuExpanded}}" onClick="{{toggleMenu}}">
+      <sc-if value="{{menuOpen}}" hint-placeholder-val="{{ false }}">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </sc-if>
+      <sc-if value="{{menuClosed}}" hint-placeholder-val="{{ true }}">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </sc-if>
+    </button>
+  </nav>
+  <sc-if value="{{menuOpen}}" hint-placeholder-val="{{ false }}">
+    <div class="mobile-menu">
+      <a href="#top" onClick="{{closeMenu}}">Solutions <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="index.html" onClick="{{closeMenu}}">Secteurs <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="realisations.html" onClick="{{closeMenu}}">Réalisations <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="contact.html">Showroom <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="actualites.html" onClick="{{closeMenu}}">Actualités <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="entreprise.html" onClick="{{closeMenu}}">L'entreprise <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="https://shop.icone-technologies.fr">Boutique en ligne <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-red" href="contact.html">Demander un devis</a>
+      <a class="btn btn-ghost" href="tel:+33442460444">Appeler le 04 42 46 04 44</a>
+    </div>
+  </sc-if>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="s-hero" id="top">
+  <div class="wrap">
+    <nav class="crumb reveal" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a><span class="sep" aria-hidden="true"></span><a href="#top">Solutions</a><span class="sep" aria-hidden="true"></span><span aria-current="page">Visioconférence &amp; connectivité</span></nav>
+    <div class="s-hero-grid">
+      <div>
+        <span class="eyebrow reveal">Solution · Visioconférence &amp; connectivité</span>
+        <h1 class="reveal" style="animation-delay:.08s">Des réunions hybrides <em>aussi naturelles</em> qu'en face à face.</h1>
+        <p class="hero-lead reveal" style="animation-delay:.16s">Caméras à suivi automatique, audio, écrans interactifs, partage sans fil et réseau : nous concevons des salles où chacun voit, entend et participe — dans la pièce comme à l'autre bout du monde.</p>
+        <div class="hero-ctas reveal" style="animation-delay:.24s">
+          <a class="btn btn-red btn-cta" href="#showroom"><span class="sig" aria-hidden="true"></span>Tester en showroom<span class="arr" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+          <a class="btn btn-ghost" href="#contact">Demander un audit de salle</a>
+        </div>
+        <div class="s-compat reveal" style="animation-delay:.32s"><span>Avec vos outils habituels :</span><span class="pill">Microsoft Teams</span><span class="pill">Zoom</span><span class="pill">Google Meet</span></div>
+      </div>
+      <div class="scene-wrap reveal" style="position:relative;animation-delay:.2s" aria-hidden="true">
+          <div class="scene">
+            <div class="scene-in">
+              <svg class="room" viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice">
+                <rect width="640" height="400" fill="#1C1C21"/>
+                <rect x="36" y="26" width="568" height="118" rx="6" fill="#24242B"/>
+                <path d="M178 26v118M320 26v118M462 26v118" stroke="#1C1C21" stroke-width="6"/>
+                <circle cx="115" cy="150" r="30" fill="#5A5A63"/><path d="M53 300c8-52 32-74 62-74s54 22 62 74z" fill="#5A5A63"/><circle cx="250" cy="150" r="30" fill="#7A4A42"/><path d="M188 300c8-52 32-74 62-74s54 22 62 74z" fill="#7A4A42"/><circle cx="390" cy="150" r="30" fill="#4A5361"/><path d="M328 300c8-52 32-74 62-74s54 22 62 74z" fill="#4A5361"/><circle cx="531" cy="150" r="30" fill="#6A6256"/><path d="M469 300c8-52 32-74 62-74s54 22 62 74z" fill="#6A6256"/>
+                <path d="M20 400 90 290h460l70 110z" fill="#2E2E35"/>
+                <rect x="150" y="300" width="70" height="8" rx="3" fill="#3A3A42"/><rect x="420" y="300" width="70" height="8" rx="3" fill="#3A3A42"/>
+                <circle cx="320" cy="330" r="12" fill="#3A3A42"/><circle cx="320" cy="330" r="5" fill="#EE7A69"/>
+              </svg>
+              <div class="frame"><i></i><i></i><i></i><i></i><b>SUIVI AUTO</b></div>
+              <div class="scene-hud"><span class="rec">En direct</span><span>Salle du conseil</span></div>
+            </div>
+            <div class="scene-strip">
+              <div><svg viewBox="0 0 120 100" aria-hidden="true"><circle cx="60" cy="38" r="19" fill="#55555E"/><path d="M20 100c4-24 20-36 40-36s36 12 40 36z" fill="#55555E"/></svg><em>Télétravail</em></div>
+              <div><svg viewBox="0 0 120 100" aria-hidden="true"><circle cx="60" cy="38" r="19" fill="#7A4A42"/><path d="M20 100c4-24 20-36 40-36s36 12 40 36z" fill="#7A4A42"/></svg><em>Agence</em></div>
+              <div><svg viewBox="0 0 120 100" aria-hidden="true"><circle cx="60" cy="38" r="19" fill="#4A5361"/><path d="M20 100c4-24 20-36 40-36s36 12 40 36z" fill="#4A5361"/></svg><em>Client</em></div>
+            </div>
+          </div>
+          <div class="s-chip c1"><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 8-6 4 6 4V8z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg></span><span>Cadrage automatique<small>La caméra suit l'intervenant</small></span></div>
+          <div class="s-chip c2"><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v4"/></svg></span><span>Audio pour toute la salle<small>Chacun est entendu</small></span></div>
+        </div>
+    </div>
+
+    <div class="subnav reveal" style="animation-delay:.4s">
+      <nav class="subnav-in" aria-label="Sur cette page">
+        <a class="is-active" href="#salles">Salles</a><a href="#equipements">Équipements</a><a href="#connectivite">Connectivité</a><a href="#installation">Installation</a><a href="#services">Services</a><a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SALLES (sélecteur interactif) ============ -->
+<section class="sec" id="salles" style="padding-top:72px">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">Pour quelle salle ?</span>
+        <h2>Une configuration pensée pour chaque espace.</h2>
+      </div>
+      <p>De la bulle de deux personnes à l'amphithéâtre, la caméra, le son et l'affichage s'adaptent à la taille de la pièce et à vos usages.</p>
+    </div>
+    <div class="seg" role="group" aria-label="Type de salle">
+      <sc-for list="{{roomTabs}}" as="t" hint-placeholder-count="4">
+        <button type="button" class="{{t.cls}}" aria-pressed="{{t.pressed}}" onClick="{{t.pick}}">{{t.label}}<small>{{t.cap}}</small></button>
+      </sc-for>
+    </div>
+    <div class="rooms">
+      <div class="plan" role="img" aria-label="{{room.planLabel}}">
+        <div class="plan-room">
+          <span class="plan-door"></span>
+          <span class="plan-screen" style="{{room.screenStyle}}"></span>
+          <span class="plan-fov {{room.fov}}"><i></i></span>
+          <span class="plan-cam"></span>
+          <span class="plan-table" style="{{room.tableStyle}}"></span>
+          <sc-for list="{{room.seats}}" as="s" hint-placeholder-count="10"><span class="plan-seat" style="{{s.style}}"></span></sc-for>
+          <sc-for list="{{room.mics}}" as="m" hint-placeholder-count="1"><span class="plan-mic" style="{{m.style}}"></span></sc-for>
+        </div>
+        <div class="plan-legend" aria-hidden="true"><span><i style="background:#CD4332"></i>Caméra &amp; champ</span><span><i style="background:#141416"></i>Micro</span><span><i style="background:#fff;border:2px solid #3a3a42"></i>Place</span></div>
+      </div>
+      <div class="room-card">
+        <span class="eyebrow">Configuration type</span>
+        <h3>{{room.title}}</h3>
+        <span class="cap">{{room.cap}}</span>
+        <p>{{room.desc}}</p>
+        <ul class="room-kit">
+          <sc-for list="{{room.kit}}" as="k" hint-placeholder-count="4"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>{{k}}</li></sc-for>
+        </ul>
+        <p class="note">Configuration indicative, affinée lors de l'audit de votre salle.</p>
+        <a class="btn btn-red" href="#contact">Demander cette configuration <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ÉQUIPEMENTS ============ -->
+<section class="sec" id="equipements" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">Équipements</span>
+        <h2>Le meilleur des marques de référence.</h2>
+      </div>
+      <p>Nous sélectionnons, assemblons et paramétrons chaque brique pour qu'elles fonctionnent ensemble, simplement.</p>
+    </div>
+    <div class="eq-grid">
+      <div class="eq-card feat"><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 8-6 4 6 4V8z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg></span><h3>Caméras PTZ &amp; barres de visio</h3><p>Suivi automatique de l'intervenant, cadrage intelligent, captation pour le streaming : la bonne caméra pour chaque taille de salle, comme la barre de visio AVer VB520 Pro.</p><span class="brands">AVer</span></div>
+      <div class="eq-card "><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span><h3>Écrans interactifs</h3><p>Écrans tactiles grand format pour présenter, annoter et collaborer avec les participants à distance.</p><span class="brands">MAXHUB · Clevertouch · i3 · Promethean · BenQ · Speechi</span></div>
+      <div class="eq-card "><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v4"/></svg></span><h3>Audio : micros &amp; haut-parleurs</h3><p>Une prise de son claire pour tous, en bout de table comme au fond de la salle.</p><span class="brands">[MARQUES AUDIO]</span></div>
+      <div class="eq-card "><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 16.1A5 5 0 0 1 5.9 20M2 12.05A9 9 0 0 1 9.95 20M2 8V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-6"/><path d="M2 20h.01"/></svg></span><h3>Partage d'écran sans fil</h3><p>Chacun projette depuis son ordinateur, sa tablette ou son smartphone, sans câble ni adaptateur.</p><span class="brands">[MARQUES]</span></div>
+      <div class="eq-card "><span class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 15h2"/></svg></span><h3>Réservation de salles</h3><p>Écrans de porte et planning partagé : on sait d'un coup d'œil quelle salle est libre.</p><span class="brands">[MARQUES]</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONNECTIVITÉ ============ -->
+<section class="sec dark on-dark" id="connectivite">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">Connectivité</span>
+        <h2>Une visio n'est jamais meilleure que son réseau.</h2>
+      </div>
+      <p>Image qui se fige, son haché : la plupart des problèmes de visio viennent du réseau. Nous traitons la salle et la connectivité ensemble, de bout en bout.</p>
+    </div>
+    <div class="chain" aria-label="De votre salle aux participants distants">
+      <span class="chain-line" aria-hidden="true"></span><span class="chain-pkt" aria-hidden="true"></span><span class="chain-pkt p2" aria-hidden="true"></span><span class="chain-pkt p3" aria-hidden="true"></span>
+        <div class="chain-node"><span class="dot"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 8-6 4 6 4V8z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg></span><b>Votre salle</b><span>Caméra, micros et écran : les équipements de visio.</span></div>
+        <div class="chain-node"><span class="dot"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.55a11 11 0 0 1 14 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01"/></svg></span><b>Wi‑Fi &amp; réseau</b><span>Un réseau dimensionné pour la vidéo, sans coupure.</span></div>
+        <div class="chain-node"><span class="dot"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01M6 18h.01"/></svg></span><b>Postes &amp; téléphonie IP</b><span>Ordinateurs, téléphones IP et visio sur le même réseau.</span></div>
+        <div class="chain-node"><span class="dot"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9z"/></svg></span><b>Votre plateforme</b><span>Teams, Zoom, Google Meet : votre outil habituel.</span></div>
+        <div class="chain-node"><span class="dot"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><b>Participants à distance</b><span>Collègues, clients, partenaires, depuis n'importe quel écran.</span></div>
+    </div>
+    <div class="conn-cards">
+        <div class="card"><div class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.55a11 11 0 0 1 14 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01"/></svg></div><h3>Réseau &amp; Wi‑Fi professionnel</h3><p>Une couverture et une bande passante pensées pour supporter la vidéo en continu, dans toutes vos salles.</p></div>
+        <div class="card"><div class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></div><h3>Téléphonie IP</h3><p>Postes, standard et visio réunis dans un même écosystème, sur votre réseau.</p></div>
+        <div class="card"><div class="ic-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01M6 18h.01"/></svg></div><h3>Informatique</h3><p>Postes de travail, configuration et suivi de votre parc, en cohérence avec vos salles.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INSTALLATION ============ -->
+<section class="sec" id="installation">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">Installation</span>
+        <h2>Un déploiement cadré, de la commande au contrôle qualité.</h2>
+      </div>
+      <p>Cinq étapes claires, un interlocuteur unique, et une salle opérationnelle à la livraison.</p>
+    </div>
+    <div class="proc">
+        <div class="proc-step"><span class="n">01</span><h3>Commande</h3><p>Votre commande est validée, en ligne ou avec votre conseiller.</p></div>
+        <div class="proc-step"><span class="n">02</span><h3>Confirmation</h3><p>Nous confirmons avec vous la date et le déroulé de l'intervention.</p></div>
+        <div class="proc-step"><span class="n">03</span><h3>Intervention technique</h3><p>Installation, raccordement et paramétrage de vos équipements.</p></div>
+        <div class="proc-step"><span class="n">04</span><h3>Fin de travaux</h3><p>Recette avec vous et signature du procès-verbal de fin de travaux.</p></div>
+        <div class="proc-step"><span class="n">05</span><h3>Contrôle qualité</h3><p>Vérification sur site du bon fonctionnement de l'ensemble.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="sec" id="services" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">Services</span>
+        <h2>Et après l'installation ?</h2>
+      </div>
+      <p>Maintenance, financement et formation : nous restons à vos côtés pendant toute la vie de vos équipements.</p>
+    </div>
+    <div class="serv">
+      <div class="serv-card a">
+        <span class="eyebrow">Maintenance</span>
+        <div class="big">1 à 8 h<small> ouvrées</small></div>
+        <p>Délai d'intervention selon votre contrat de maintenance.</p>
+        <ul><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Pièces détachées disponibles</li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Techniciens formés régulièrement</li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Maintenance préventive</li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Livraison automatique des consommables</li></ul>
+      </div>
+      <div class="serv-card b">
+        <span class="eyebrow">Financement</span>
+        <div class="big">24 à 63<small> mois</small></div>
+        <p>La location longue durée pour lisser l'investissement — ou l'achat si vous préférez.</p>
+        <ul><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Achat</li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Location de 24 à 63 mois</li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Reprise de vos contrats en cours</li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Rachat de votre matériel</li></ul>
+      </div>
+      <div class="serv-card c">
+        <span class="eyebrow">Formation</span>
+        <h3 style="font-size:34px;line-height:1.05">Des équipes autonomes dès le premier jour.</h3>
+        <p>Lancer une réunion, partager un écran, piloter la caméra : vos utilisateurs prennent en main leurs équipements.</p>
+        <ul><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Prise en main à l'installation</li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>[MODALITÉS DE FORMATION À PRÉCISER]</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUES + RÉALISATION ============ -->
+<section style="padding:0 0 112px">
+  <div class="wrap">
+    <div class="sec-head" style="margin-bottom:28px">
+      <div><span class="eyebrow">Nos marques partenaires</span></div>
+    </div>
+    <div class="s-brands"><span>AVer</span><span>MAXHUB</span><span>Clevertouch</span><span>i3 Technologies</span><span>Promethean</span><span>BenQ</span><span>Speechi</span><span>Easypitch</span></div>
+
+    <div class="case" style="margin-top:72px">
+      <div class="case-img">[PHOTO DE LA RÉALISATION]</div>
+      <div class="case-body">
+        <span class="eyebrow">Réalisation</span>
+        <blockquote>« [Citation du client sur son nouvel espace de visioconférence.] »</blockquote>
+        <cite>[Prénom Nom], [Fonction] — [Entreprise ou établissement]</cite>
+        <div class="case-tags"><span>Salle du conseil</span><span>Visioconférence</span><span>[SECTEUR]</span></div>
+        <div style="margin-top:auto"><a class="btn btn-ghost" href="realisations.html">Voir toutes les réalisations <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" style="padding:0 0 112px">
+  <div class="wrap">
+    <div class="faq-wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Questions fréquentes</span>
+        <h2 style="margin-top:18px">Vous vous posez la question ?</h2>
+        <p>Une autre question ? Appelez-nous au 04 42 46 04 44.</p>
+      </div>
+      <div class="faq">
+          <details name="faq" open><summary>Vos équipements fonctionnent-ils avec Teams, Zoom ou Google Meet ?<span class="pm" aria-hidden="true"></span></summary><div class="ans">Les solutions que nous installons s'adaptent à votre outil de visioconférence. Nous validons la compatibilité avec vous lors de l'audit de votre salle.</div></details>
+          <details name="faq"><summary>Peut-on tester avant d'acheter ?<span class="pm" aria-hidden="true"></span></summary><div class="ans">Oui. Notre showroom de Vitrolles vous permet de lancer une visio, tester le suivi automatique, le son et le partage sans fil en conditions réelles.</div></details>
+          <details name="faq"><summary>Quelles formules de financement proposez-vous ?<span class="pm" aria-hidden="true"></span></summary><div class="ans">Achat, location sur 24 à 63 mois, reprise de vos contrats en cours ou rachat de votre matériel existant.</div></details>
+          <details name="faq"><summary>Que se passe-t-il en cas de panne ?<span class="pm" aria-hidden="true"></span></summary><div class="ans">Selon votre contrat de maintenance, nos techniciens interviennent sous 1 à 8 heures ouvrées, avec des pièces détachées disponibles et une maintenance préventive.</div></details>
+          <details name="faq"><summary>Où intervenez-vous ?<span class="pm" aria-hidden="true"></span></summary><div class="ans">Depuis Vitrolles, nous intervenons à Marseille et dans ses alentours. [ZONE D'INTERVENTION À PRÉCISER]</div></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SHOWROOM CTA ============ -->
+<section id="showroom">
+  <div class="wrap">
+    <div class="band">
+      <svg class="band-disc" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="100" fill="#fff"/></svg>
+      <div style="position:relative;z-index:1">
+        <span class="eyebrow">Votre showroom</span>
+        <h2 style="margin-top:18px">Venez tester une salle connectée.</h2>
+        <p>À Vitrolles, lancez une visio, testez le suivi automatique, le son et le partage sans fil avant de vous décider.</p>
+        <div class="band-ctas">
+          <a class="btn btn-white" href="#contact">Prendre rendez-vous <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-outline-w" href="tel:+33442460444">04 42 46 04 44</a>
+        </div>
+      </div>
+      <div class="band-card" id="contact">
+        <div class="row"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><div><b>Adresse</b>92 boulevard de l'Europe<br>13127 Vitrolles (Provence)</div></div>
+        <div class="row"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><div><b>Téléphone</b>04 42 46 04 44</div></div>
+        <div class="row"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><div><b>E-mail</b>contact@icone-technologies.fr</div></div>
+        <div class="row"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><div><b>Horaires</b>[HORAIRES D'OUVERTURE]</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot on-dark">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <a class="foot-logo" href="index.html" aria-label="Icone Technologies — accueil"><img src="img/icone-logo.svg" alt="Icone Technologies"></a>
+        <p class="foot-about">Le spécialiste des équipements numériques professionnels en Provence : affichage, collaboration, informatique, téléphonie et reprographie.</p>
+        <div class="social">
+          <a href="#" aria-label="LinkedIn"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 17a24 24 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.6 49.6 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24 24 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.6 49.6 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Entreprise</h4>
+        <ul><li><a href="entreprise.html">Notre histoire</a></li><li><a href="realisations.html">Nos références</a></li><li><a href="#showroom">Votre showroom</a></li><li><a href="index.html">Partenaires</a></li></ul>
+      </div>
+      <div>
+        <h4>Solutions</h4>
+        <ul><li><a href="index.html">Univers numérique</a></li><li><a href="index.html">Reprographie</a></li><li><a href="index.html">Formation</a></li><li><a href="#">Catalogues</a></li><li><a href="https://shop.icone-technologies.fr">Boutique en ligne</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul><li><a href="#showroom">92 bd de l'Europe, 13127 Vitrolles</a></li><li><a href="tel:+33442460444">04 42 46 04 44</a></li><li><a href="mailto:contact@icone-technologies.fr">contact@icone-technologies.fr</a></li></ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Icone Technologies — Tous droits réservés</span>
+      <nav aria-label="Liens légaux"><a href="#">Mentions légales</a><a href="#">CGV</a><a href="#">Confidentialité</a><a href="#">Cookies</a></nav>
+    </div>
+  </div>
+</footer>
+
+</div>
+</template>
+<script src="js/dc-lite.js"></script>
+<script>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { room: 1, menuOpen: false };
+  }
+  renderVals() {
+    const ROOMS = [
+      { label: 'Bulle', cap: '2 à 4 personnes', title: 'Bulle de visio', desc: "Un petit espace pour les points rapides : on entre, on lance la réunion, c'est parti.", kit: ['Barre de visio tout-en-un : caméra grand angle, micros et haut-parleurs', 'Écran de 55 à 65 pouces', "Partage d'écran sans fil", 'Lancement de réunion simplifié'], table: [26, 24], side: 2, ends: 0, mics: [[50, 6]], fov: 'wide', screen: 34 },
+      { label: 'Salle de réunion', cap: '6 à 10 personnes', title: 'Salle de réunion', desc: "La salle du quotidien : chacun voit l'écran, est vu par la caméra et entendu clairement.", kit: ['Barre de visio, par exemple AVer VB520 Pro', 'Écran interactif de 75 à 86 pouces', 'Micro de table omnidirectionnel', "Partage d'écran sans fil", 'Écran de réservation à la porte'], table: [52, 22], side: 4, ends: 1, mics: [[50, 58]], fov: 'wide', screen: 46 },
+      { label: 'Salle du conseil', cap: '12 à 20 personnes', title: 'Salle du conseil', desc: "Pour les grandes réunions : la caméra suit l'intervenant et la prise de son couvre toute la table.", kit: ["Caméras PTZ à suivi automatique de l'intervenant", 'Micros plafonniers ou de table', 'Double écran ou mur LED', 'Système de contrôle de salle', "Partage d'écran sans fil"], table: [72, 26], side: 7, ends: 1, mics: [[34, 58], [66, 58]], fov: 'ptz', screen: 60 },
+      { label: 'Amphi & formation', cap: '30 personnes et plus', title: 'Amphithéâtre & formation', desc: "Cours, conférences, assemblées : captation de l'intervenant, diffusion en direct et sonorisation.", kit: ["Caméra PTZ à suivi de l'intervenant", 'Captation et diffusion en direct (streaming)', 'Vidéoprojecteur, mur LED ou écran géant', 'Sonorisation et micros', "Écran interactif pour l'intervenant"], amphi: true, mics: [[50, 24], [28, 64], [72, 64]], fov: 'ptz', screen: 64 }
+    ];
+    const i = this.state.room;
+    const r = ROOMS[i];
+    const pos = (x, y) => ({ style: 'left:' + x.toFixed(1) + '%;top:' + y.toFixed(1) + '%' });
+    let seats = [];
+    let tableStyle;
+    if (r.amphi) {
+      for (let row = 0; row < 4; row++) for (let k = 0; k < 9; k++) seats.push(pos(14 + k * 9, 46 + row * 12));
+      tableStyle = 'left:50%;top:26%;width:14%;height:8%;border-radius:8px';
+    } else {
+      const [w, h] = r.table, cy = 58;
+      for (let k = 0; k < r.side; k++) {
+        const x = 50 - w / 2 + w * (k + 0.5) / r.side;
+        seats.push(pos(x, cy - h / 2 - 7));
+        seats.push(pos(x, cy + h / 2 + 7));
+      }
+      if (r.ends) { seats.push(pos(50 - w / 2 - 5, cy)); seats.push(pos(50 + w / 2 + 5, cy)); }
+      tableStyle = 'left:50%;top:' + cy + '%;width:' + w + '%;height:' + h + '%';
+    }
+    const open = this.state.menuOpen;
+    return {
+      roomTabs: ROOMS.map((x, j) => ({ label: x.label, cap: x.cap, cls: j === i ? 'is-on' : '', pressed: j === i ? 'true' : 'false', pick: () => this.setState({ room: j }) })),
+      room: {
+        title: r.title, cap: r.cap, desc: r.desc, kit: r.kit, fov: r.fov,
+        seats, tableStyle,
+        mics: r.mics.map(m => pos(m[0], m[1])),
+        screenStyle: 'width:' + r.screen + '%',
+        planLabel: 'Plan type : ' + r.title + ', ' + r.cap
+      },
+      menuOpen: open,
+      menuClosed: !open,
+      menuLabel: open ? 'Fermer le menu' : 'Ouvrir le menu',
+      menuExpanded: open ? 'true' : 'false',
+      toggleMenu: () => this.setState({ menuOpen: !this.state.menuOpen }),
+      closeMenu: () => this.setState({ menuOpen: false })
+    };
+  }
+}
+DC.mount(Component);
+</script>
+<script src="js/maquette.js"></script>
+</body>
+</html>
